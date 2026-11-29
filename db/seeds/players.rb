@@ -2868,7 +2868,7 @@ players = [
         "number": '36',
         "position": 'RB',
         "exp": 0,
-        "status": 'PS'
+        "status": 'Active'
       }
     ]
   },
