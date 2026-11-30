@@ -12,6 +12,7 @@ players = [
         "position": 'S',
         "exp": 5,
         "status": 'Active',
+        "games": 17,
         "tackles": 81,
         "solo_tackles": 50,
         "assist": 31,
@@ -26,11 +27,11 @@ players = [
         "position": 'S',
         "exp": 6,
         "status": 'Active',
-        "games": 11,
+        "games": 12,
         "pass_def": 5,
-        "tackles": 40,
+        "tackles": 42,
         "solo_tackles": 25,
-        "assist": 15,
+        "assist": 17,
         "def_int": 1
       }
     ]
@@ -58,10 +59,10 @@ players = [
         "position": 'CB',
         "exp": 5,
         "status": 'Active',
-        "games": 9,
-        "tackles": 31,
-        "solo_tackles": 24,
-        "assist": 7,
+        "games": 10,
+        "tackles": 34,
+        "solo_tackles": 26,
+        "assist": 8,
         "pass_def": 7
       }
     ]
@@ -278,18 +279,18 @@ players = [
         "position": 'K',
         "exp": 3,
         "status": 'Active',
-        "games": 11,
+        "games": 12,
         "tackles": 3,
         "solo_tackles": 2,
         "assist": 1,
-        "fg_att": 28,
-        "fg_made": 24,
-        "xp_att": 20,
-        "xp_made": 19,
+        "fg_att": 31,
+        "fg_made": 27,
+        "xp_att": 23,
+        "xp_made": 22,
         "fg_1to19": '0 - 0',
         "fg_20to29": '3 - 3',
-        "fg_30to39": '4 - 4',
-        "fg_40to49": '8 - 9',
+        "fg_30to39": '5 - 5',
+        "fg_40to49": '10 - 11',
         "fg_50to59": '9 - 11',
         "fg_60Plus": '0 - 1'
       }
@@ -422,6 +423,7 @@ players = [
         "position": 'QB',
         "exp": 0,
         "status": 'Active',
+        "games": 4,
         "pass_att": 84,
         "comp": 50,
         "comp_pct": 59.5,
@@ -506,19 +508,25 @@ players = [
         "position": 'QB',
         "exp": 3,
         "status": 'Active',
-        "games": 2,
-        "pass_att": 4,
-        "comp": 2,
-        "pass_yards": 8,
-        "pass_ypg": 4.0,
-        "pass_long": 5,
-        "comp_pct": 50,
-        "qb_rtng": 56.3,
-        "rush_att": 3,
-        "rush_yds": 6,
-        "rush_ypg": 3.0,
-        "rush_ypc": 2.0,
-        "rush_long": 5
+        "games": 3,
+        "pass_att": 29,
+        "comp": 16,
+        "pass_yards": 206,
+        "pass_ypg": 68.7,
+        "pass_long": 61,
+        "comp_pct": 55.2,
+        "qb_rtng": 63.3,
+        "rush_att": 16,
+        "rush_yds": 59,
+        "rush_ypg": 19.7,
+        "rush_ypc": 3.7,
+        "rush_long": 31,
+        "rec": 1,
+        "rec_targets": 1,
+        "rec_yds": -8,
+        "rec_ypc": -8.0,
+        "rec_yac": -5,
+        "rec_ypg": -2.7
       }
     ]
   },
@@ -591,6 +599,7 @@ players = [
         "position": 'WR',
         "exp": 1,
         "status": 'IR',
+        "games": 11,
         "rec": 2,
         "rec_targets": 2,
         "rec_ypg": 0.5,
@@ -614,22 +623,22 @@ players = [
         "position": 'WR',
         "exp": 3,
         "status": 'Active',
-        "games": 8,
-        "rec": 5,
-        "rec_targets": 8,
-        "rec_yds": 92,
-        "rec_long": 31,
-        "rec_yac": 54,
-        "rec_ypc": 18.4,
-        "rec_ypg": 33.1,
-        "pr_ret": 6,
-        "pr_fc": 13,
-        "pr_lng": 20,
-        "pr_yds": 39,
-        "pr_yds_ret": 6.5,
-        "kr_ret": 9,
-        "kr_yds": 264,
-        "kr_yds_ret": 29.3,
+        "games": 9,
+        "rec": 6,
+        "rec_targets": 10,
+        "rec_yds": 153,
+        "rec_long": 61,
+        "rec_yac": 64,
+        "rec_ypc": 25.5,
+        "rec_ypg": 17.0,
+        "pr_ret": 8,
+        "pr_fc": 14,
+        "pr_lng": 40,
+        "pr_yds": 87,
+        "pr_yds_ret": 10.9,
+        "kr_ret": 11,
+        "kr_yds": 310,
+        "kr_yds_ret": 28.2,
         "kr_lng": 54
       }
     ]
@@ -752,6 +761,7 @@ players = [
         "position": 'P',
         "exp": 8,
         "status": 'Active',
+        "games": 17,
         "punt": 44,
         "punt_yards": 2146,
         "punt_in20": 22,
@@ -772,11 +782,11 @@ players = [
         "position": 'P',
         "exp": 9,
         "status": 'Active',
-        "games": 11,
-        "punt": 39,
-        "punt_yards": 1932,
-        "punt_in20": 15,
-        "punt_avg": 49.5,
+        "games": 12,
+        "punt": 43,
+        "punt_yards": 2121,
+        "punt_in20": 16,
+        "punt_avg": 49.3,
         "punt_lng": 61,
         "blocked": 1
       }
@@ -873,13 +883,13 @@ players = [
         "position": 'WR',
         "exp": 6,
         "status": 'PS',
-        "games": 1,
+        "games": 2,
         "rec": 1,
-        "rec_targets": 3,
+        "rec_targets": 4,
         "rec_yds": 26,
         "rec_long": 26,
         "rec_yac": 6,
-        "rec_ypc": 26.0,
+        "rec_ypc": 13.0,
         "rec_ypg": 26.0
       }
     ]
@@ -1193,7 +1203,7 @@ players = [
         "position": 'WR',
         "exp": 7,
         "status": 'Active',
-        "games": 5,
+        "games": 6,
         "tackles": 1,
         "assist": 1
       }
@@ -1242,14 +1252,14 @@ players = [
         "position": 'WR',
         "exp": 10,
         "status": 'Active',
-        "games": 11,
-        "rec": 19,
-        "rec_targets": 35,
-        "rec_yds": 239,
+        "games": 12,
+        "rec": 20,
+        "rec_targets": 38,
+        "rec_yds": 251,
         "rec_long": 48,
         "rec_yac": 68,
         "rec_ypc": 12.6,
-        "rec_ypg": 33.1,
+        "rec_ypg": 20.9,
         "rec_td": 1,
         "tackles": 1,
         "assist": 1
@@ -1485,26 +1495,26 @@ players = [
         "position": 'WR',
         "exp": 8,
         "status": 'Active',
-        "games": 7,
+        "games": 8,
         "rush_att": 2,
         "rush_yds": 6,
         "rush_ypg": 0.9,
         "rush_ypc": 3.0,
         "rush_long": 3,
-        "rec": 5,
-        "rec_targets": 8,
-        "rec_yds": 92,
+        "rec": 7,
+        "rec_targets": 16,
+        "rec_yds": 144,
         "rec_long": 55,
         "rec_yac": 103,
         "rec_ypc": 20.6,
-        "rec_ypg": 20.6,
-        "rec_td": 2,
-        "tackles": 12,
-        "solo_tackles": 8,
-        "assist": 4,
-        "kr_ret": 6,
-        "kr_yds": 142,
-        "kr_yds_ret": 23.7,
+        "rec_ypg": 18.0,
+        "rec_td": 1,
+        "tackles": 14,
+        "solo_tackles": 9,
+        "assist": 5,
+        "kr_ret": 11,
+        "kr_yds": 272,
+        "kr_yds_ret": 24.7,
         "kr_lng": 33
       }
     ]
@@ -1561,6 +1571,7 @@ players = [
         "position": 'QB',
         "exp": 8,
         "status": 'Waived',
+        "games": 11,
         "comp": 182,
         "pass_att": 302,
         "comp_pct": 60.3,
@@ -1754,11 +1765,11 @@ players = [
         "position": 'RB',
         "exp": 1,
         "status": 'Active',
-        "games": 3,
-        "rush_att": 7,
-        "rush_yds": 48,
-        "rush_ypg": 16,
-        "rush_ypc": 6.9,
+        "games": 4,
+        "rush_att": 8,
+        "rush_yds": 50,
+        "rush_ypg": 12.5,
+        "rush_ypc": 6.3,
         "rush_long": 12,
         "rec": 1,
         "rec_targets": 1,
@@ -1766,7 +1777,7 @@ players = [
         "rec_long": 11,
         "rec_yac": 7,
         "rec_ypc": 11.0,
-        "rec_ypg": 3.7
+        "rec_ypg": 2.8
       }
     ]
   },
@@ -1886,12 +1897,12 @@ players = [
         "position": 'S',
         "exp": 0,
         "status": 'Active',
-        "games": 10,
-        "tackles": 53,
-        "solo_tackles": 30,
-        "assist": 23,
-        "pass_def": 3,
-        "def_int": 1
+        "games": 11,
+        "tackles": 57,
+        "solo_tackles": 33,
+        "assist": 24,
+        "pass_def": 4,
+        "def_int": 2
       }
     ]
   },
@@ -1972,10 +1983,10 @@ players = [
         "position": 'CB',
         "exp": 5,
         "status": 'Active',
-        "games": 6,
-        "tackles": 13,
-        "solo_tackles": 7,
-        "assist": 6,
+        "games": 7,
+        "tackles": 17,
+        "solo_tackles": 9,
+        "assist": 8,
         "def_sacks": 1,
         "tackles_loss": 1,
         "pass_def": 2
@@ -2052,13 +2063,13 @@ players = [
         "position": 'CB',
         "exp": 2,
         "status": 'Active',
-        "games": 9,
-        "tackles": 45,
-        "solo_tackles": 28,
-        "assist": 17,
-        "tackles_loss": 4,
+        "games": 10,
+        "tackles": 48,
+        "solo_tackles": 30,
+        "assist": 18,
+        "tackles_loss": 5,
         "pass_def": 5,
-        "def_fumble": 3,
+        "def_fumble": 4,
         "def_sacks": 2
       }
     ]
@@ -2145,22 +2156,22 @@ players = [
         "position": 'RB',
         "exp": 7,
         "status": 'Active',
-        "games": 11,
-        "rush_att": 188,
-        "rush_yds": 760,
-        "rush_ypg": 69.1,
-        "rush_ypc": 4.0,
+        "games": 12,
+        "rush_att": 209,
+        "rush_yds": 893,
+        "rush_ypg": 74.4,
+        "rush_ypc": 4.3,
         "rush_long": 38,
-        "rush_td": 8,
+        "rush_td": 10,
         "off_fumble": 4,
-        "rec": 32,
-        "rec_targets": 45,
-        "rec_yds": 246,
+        "rec": 35,
+        "rec_targets": 49,
+        "rec_yds": 292,
         "rec_long": 38,
-        "rec_yac": 309,
-        "rec_ypc": 7.7,
-        "rec_ypg": 22.4,
-        "rec_td": 2
+        "rec_yac": 359,
+        "rec_ypc": 8.3,
+        "rec_ypg": 24.3,
+        "rec_td": 0
       }
     ]
   },
@@ -2307,10 +2318,11 @@ players = [
         "position": 'S',
         "exp": 1,
         "status": 'Active',
-        "games": 11,
-        "tackles": 37,
-        "solo_tackles": 16,
-        "assist": 21
+        "games": 12,
+        "tackles": 40,
+        "solo_tackles": 17,
+        "assist": 23,
+        "pass_def": 1
       }
     ]
   },
@@ -2673,7 +2685,7 @@ players = [
         "position": 'CB',
         "exp": 0,
         "status": 'Active',
-        "games": 11,
+        "games": 12,
         "tackles": 13,
         "solo_tackles": 10,
         "assist": 3,
@@ -2755,9 +2767,9 @@ players = [
         "position": 'CB',
         "exp": 1,
         "status": 'PS',
-        "games": 3,
-        "tackles": 3,
-        "solo_tackles": 1,
+        "games": 4,
+        "tackles": 4,
+        "solo_tackles": 2,
         "assist": 2
       }
     ]
@@ -2868,7 +2880,14 @@ players = [
         "number": '36',
         "position": 'RB',
         "exp": 0,
-        "status": 'PS'
+        "status": 'PS',
+        "games": 1,
+        "rec": 1,
+        "rec_targets": 1,
+        "rec_yds": 7,
+        "rec_ypc": 7.0,
+        "rec_yac": 7,
+        "rec_ypg": 7.0
       }
     ]
   },
@@ -3008,10 +3027,10 @@ players = [
         "position": 'S',
         "exp": 8,
         "status": 'Active',
-        "games": 11,
-        "tackles": 7,
+        "games": 12,
+        "tackles": 8,
         "solo_tackles": 6,
-        "assist": 1
+        "assist": 2
       }
     ]
   },
@@ -3400,7 +3419,7 @@ players = [
         "position": 'LB',
         "exp": 0,
         "status": 'Active',
-        "games": 11,
+        "games": 12,
         "tackles": 2,
         "solo_tackles": 2
       }
@@ -3527,7 +3546,7 @@ players = [
         "position": 'LS',
         "exp": 10,
         "status": 'Active',
-        "games": 10,
+        "games": 11,
         "tackles": 2,
         "solo_tackles": 1,
         "assist": 1
@@ -3752,14 +3771,14 @@ players = [
         "position": 'TE',
         "exp": 9,
         "status": 'Active',
-        "games": 4,
+        "games": 5,
         "rec": 1,
         "rec_targets": 1,
         "rec_yds": 7,
         "rec_long": 7,
         "rec_yac": 7,
         "rec_ypc": 7.0,
-        "rec_ypg": 1.8
+        "rec_ypg": 1.4
       }
     ]
   },
@@ -3820,10 +3839,10 @@ players = [
         "position": 'LB',
         "exp": 0,
         "status": 'Active',
-        "games": 9,
-        "tackles": 50,
-        "solo_tackles": 16,
-        "assist": 34,
+        "games": 10,
+        "tackles": 60,
+        "solo_tackles": 19,
+        "assist": 41,
         "tackles_loss": 1
       }
     ]
@@ -3953,10 +3972,10 @@ players = [
         "position": 'EDGE',
         "exp": 0,
         "status": 'Active',
-        "games": 7,
-        "tackles": 5,
+        "games": 8,
+        "tackles": 6,
         "solo_tackles": 1,
-        "assist": 4
+        "assist": 5
       }
     ]
   },
@@ -3971,6 +3990,7 @@ players = [
         "position": 'LB',
         "exp": 5,
         "status": 'Waived',
+        "games": 9,
         "tackles": 65,
         "solo_tackles": 34,
         "assist": 31,
@@ -4022,13 +4042,13 @@ players = [
         "position": 'LB',
         "exp": 0,
         "status": 'Active',
-        "games": 8,
-        "tackles": 50,
-        "solo_tackles": 19,
-        "assist": 31,
+        "games": 9,
+        "tackles": 58,
+        "solo_tackles": 21,
+        "assist": 37,
         "pass_def": 2,
-        "tackles_loss": 5,
-        "def_sacks": 2
+        "tackles_loss": 5.5,
+        "def_sacks": 2.5
       }
     ]
   },
@@ -4327,12 +4347,12 @@ players = [
         "position": 'LB',
         "exp": 2,
         "status": 'Active',
-        "games": 9,
+        "games": 10,
         "tackles": 32,
         "solo_tackles": 13,
         "assist": 19,
         "tackles_loss": 1,
-        "pass_def": 1,
+        "pass_def": 2,
         "def_fumble": 1
       }
     ]
@@ -5061,9 +5081,9 @@ players = [
         "position": 'DT',
         "exp": 7,
         "status": 'Active',
-        "games": 3,
-        "tackles": 2,
-        "solo_tackles": 1,
+        "games": 4,
+        "tackles": 3,
+        "solo_tackles": 2,
         "assist": 1
       }
     ]
@@ -5281,7 +5301,7 @@ players = [
         "position": 'WR',
         "exp": 0,
         "status": 'Active',
-        "games": 11,
+        "games": 12,
         "rush_att": 3,
         "rush_yds": 21,
         "rush_ypg": 1.9,
@@ -5532,21 +5552,23 @@ players = [
         "position": 'TE',
         "exp": 2,
         "status": 'Active',
-        "games": 9,
+        "games": 10,
         "rush_att": 4,
         "rush_yds": 9,
         "rush_ypg": 1.0,
         "rush_ypc": 2.3,
         "rush_long": 3,
         "rush_td": 1,
-        "rec": 41,
-        "rec_targets": 61,
-        "rec_yds": 298,
+        "rec": 47,
+        "rec_targets": 70,
+        "rec_yds": 361,
         "rec_long": 29,
-        "rec_yac": 165,
-        "rec_ypc": 7.3,
-        "rec_ypg": 33.1,
-        "rec_td": 3
+        "rec_yac": 181,
+        "rec_ypc": 7.7,
+        "rec_ypg": 36.1,
+        "rec_td": 2,
+        "tackles": 1,
+        "solo_tackles": 1
       }
     ]
   },
@@ -5617,16 +5639,16 @@ players = [
         "position": 'TE',
         "exp": 5,
         "status": 'Active',
-        "games": 11,
+        "games": 12,
         "rec": 4,
-        "rec_targets": 7,
+        "rec_targets": 8,
         "rec_yds": 21,
         "rec_long": 9,
         "rec_yac": 16,
         "rec_ypc": 5.3,
-        "rec_ypg": 1.9,
-        "tackles": 7,
-        "solo_tackles": 4,
+        "rec_ypg": 1.8,
+        "tackles": 8,
+        "solo_tackles": 5,
         "assist": 3
       }
     ]
@@ -5756,13 +5778,13 @@ players = [
         "position": 'DT',
         "exp": 10,
         "status": 'Active',
-        "games": 11,
-        "tackles": 39,
-        "solo_tackles": 14,
-        "assist": 25,
+        "games": 12,
+        "tackles": 45,
+        "solo_tackles": 17,
+        "assist": 28,
         "pass_def": 4,
-        "def_sacks": 0.5,
-        "tackles_loss": 2.5
+        "def_sacks": 1.0,
+        "tackles_loss": 4.0
       }
     ]
   },
@@ -5817,13 +5839,13 @@ players = [
         "position": 'DE',
         "exp": 2,
         "status": 'Active',
-        "games": 11,
-        "tackles": 23,
+        "games": 12,
+        "tackles": 24,
         "solo_tackles": 10,
-        "assist": 13,
-        "def_sacks": 2,
-        "tackles_loss": 3,
-        "pass_def": 7,
+        "assist": 14,
+        "def_sacks": 2.5,
+        "tackles_loss": 3.5,
+        "pass_def": 9,
         "def_fumble": 1
       }
     ]
@@ -5979,10 +6001,10 @@ players = [
         "position": 'DT',
         "exp": 1,
         "status": 'Active',
-        "games": 11,
-        "tackles": 10,
+        "games": 12,
+        "tackles": 13,
         "solo_tackles": 5,
-        "assist": 5
+        "assist": 8
       }
     ]
   },
@@ -6106,14 +6128,14 @@ players = [
         "position": 'DT',
         "exp": 4,
         "status": 'Active',
-        "games": 11,
-        "tackles": 31,
-        "solo_tackles": 15,
-        "assist": 16,
-        "tackles_loss": 6,
+        "games": 12,
+        "tackles": 36,
+        "solo_tackles": 18,
+        "assist": 18,
+        "tackles_loss": 8,
         "pass_def": 3,
         "fumble_rec": 1,
-        "def_sacks": 5
+        "def_sacks": 6
       }
     ]
   },
@@ -6210,9 +6232,9 @@ players = [
       "position": 'DE',
       "exp": 9,
       "status": 'Active',
-        "games": 1,
-        "tackles": 1,
-        "assist": 1
+      "games": 2,
+      "tackles": 1,
+      "assist": 1
     ]
   },
   {
@@ -6273,13 +6295,13 @@ players = [
         "position": 'DE',
         "exp": 3,
         "status": 'Active',
-        "games": 11,
-        "tackles": 22,
-        "solo_tackles": 13,
-        "assist": 9,
-        "tackles_loss": 3,
+        "games": 12,
+        "tackles": 26,
+        "solo_tackles": 15,
+        "assist": 11,
+        "tackles_loss": 4,
         "pass_def": 2,
-        "def_sacks": 3,
+        "def_sacks": 4,
         "def_fumble": 1
       }
     ]
@@ -6332,12 +6354,12 @@ players = [
         "position": 'DE',
         "exp": 9,
         "status": 'Active',
-        "games": 6,
-        "tackles": 13,
-        "solo_tackles": 7,
-        "assist": 6,
-        "def_sacks": 0.5,
-        "tackles_loss": 1.5,
+        "games": 7,
+        "tackles": 15,
+        "solo_tackles": 8,
+        "assist": 7,
+        "def_sacks": 1.0,
+        "tackles_loss": 2,
         "def_fumble": 1
       }
     ]
