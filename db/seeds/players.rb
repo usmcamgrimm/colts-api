@@ -2248,7 +2248,7 @@ players = [
         "number": '29',
         "position": 'CB',
         "exp": 0,
-        "status": 'Waived',
+        "status": 'PS',
         "games": 6,
         "tackles": 9,
         "solo_tackles": 4,
@@ -3185,7 +3185,7 @@ players = [
         "number": '40',
         "position": 'CB',
         "exp": 3,
-        "status": 'PS'
+        "status": 'Released'
       }
     ]
   },
