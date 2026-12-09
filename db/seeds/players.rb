@@ -1202,7 +1202,7 @@ players = [
         "number": '12',
         "position": 'WR',
         "exp": 7,
-        "status": 'Active',
+        "status": 'Waived',
         "games": 6,
         "tackles": 1,
         "assist": 1
@@ -4622,6 +4622,20 @@ players = [
         "position": 'T',
         "exp": 4,
         "status": 'Released'
+      }
+    ]
+  },
+  {
+    "name": 'Easton Kilty',
+    "college": 'Kansas State',
+    "photo": 'https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/4696488.png&w=350&h=254',
+    "season_stats_attributes": [
+      {
+        "year": 2026,
+        "number": '64',
+        "position": 'G',
+        "exp": 1,
+        "status": 'Active'
       }
     ]
   },
