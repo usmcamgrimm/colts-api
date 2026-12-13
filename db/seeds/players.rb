@@ -1202,7 +1202,7 @@ players = [
         "number": '12',
         "position": 'WR',
         "exp": 7,
-        "status": 'Waived',
+        "status": 'PS',
         "games": 6,
         "tackles": 1,
         "assist": 1
@@ -4733,7 +4733,7 @@ players = [
         "number": '66',
         "position": 'G',
         "exp": 1,
-        "status": 'PS'
+        "status": 'Released'
       }
     ]
   },
