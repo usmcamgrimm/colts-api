@@ -2880,7 +2880,7 @@ players = [
         "number": '36',
         "position": 'RB',
         "exp": 0,
-        "status": 'PS',
+        "status": 'Active',
         "games": 1,
         "rec": 1,
         "rec_targets": 1,
@@ -5493,7 +5493,7 @@ players = [
         "number": '83',
         "position": 'TE',
         "exp": 7,
-        "status": 'PS'
+        "status": 'Active'
       }
     ]
   },
