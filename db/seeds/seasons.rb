@@ -932,8 +932,8 @@ Season.create!([
   {
     year: 2026,
     week: '16',
-    gamedate: 'TBD',
-    gametime: 'TBD',
+    gamedate: 'Sat 12/26',
+    gametime: '4:30PM',
     location: 'home',
     result: '',
     score: '',
