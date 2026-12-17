@@ -58,7 +58,7 @@ players = [
         "number": '1',
         "position": 'CB',
         "exp": 5,
-        "status": 'Active',
+        "status": 'IR',
         "games": 11,
         "tackles": 35,
         "solo_tackles": 27,
@@ -3196,6 +3196,20 @@ players = [
     ]
   },
   {
+    "name": 'Anthony Kendall',
+    "college": 'Baldwin Wallace College',
+    "photo": 'https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/5143279.png&w=350&h=254',
+    "season_stats_attributes": [
+      {
+        "year": 2026,
+        "number": '40',
+        "position": 'CB',
+        "exp": 3,
+        "status": 'PS'
+      }
+    ]
+  },
+  {
     "name": 'Grant Stuard',
     "college": 'Houston',
     "photo": 'https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/4240255.png&w=350&h=254',
@@ -5504,7 +5518,7 @@ players = [
         "number": '83',
         "position": 'TE',
         "exp": 7,
-        "status": 'PS'
+        "status": 'Active'
       }
     ]
   },
