@@ -2254,7 +2254,7 @@ players = [
         "number": '29',
         "position": 'CB',
         "exp": 0,
-        "status": 'PS',
+        "status": 'Active',
         "games": 6,
         "tackles": 9,
         "solo_tackles": 4,
@@ -5009,7 +5009,7 @@ players = [
         "number": '72',
         "position": 'DE',
         "exp": 5,
-        "status": 'IR'
+        "status": 'Active'
       }
     ]
   },
@@ -5746,7 +5746,7 @@ players = [
         "number": '86',
         "position": 'TE',
         "exp": 4,
-        "status": 'Active',
+        "status": 'IR',
         "games": 3,
         "rec": 2,
         "rec_targets": 10,
@@ -6270,7 +6270,7 @@ players = [
       "number": '96',
       "position": 'DE',
       "exp": 9,
-      "status": 'Active',
+      "status": 'Released',
       "games": 3,
       "tackles": 2,
       "assist": 2
