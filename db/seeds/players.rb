@@ -3776,7 +3776,7 @@ players = [
         "number": '49',
         "position": 'TE',
         "exp": 5,
-        "status": 'PS'
+        "status": 'Active'
       }
     ]
   },
@@ -5072,7 +5072,7 @@ players = [
         "number": '73',
         "position": 'DE',
         "exp": 6,
-        "status": 'PS'
+        "status": 'Active'
       }
     ]
   },
