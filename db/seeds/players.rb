@@ -4508,6 +4508,20 @@ players = [
         "number": '61',
         "position": 'C',
         "exp": 0,
+        "status": 'Released'
+      }
+    ]
+  },
+  {
+    "name": 'Roberet Beal Jr.',
+    "college": 'Georgia',
+    "photo": 'https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/4259558.png&w=350&h=254',
+    "season_stats_attributes": [
+      {
+        "year": 2026,
+        "number": '61',
+        "position": 'DE',
+        "exp": 4,
         "status": 'PS'
       }
     ]
