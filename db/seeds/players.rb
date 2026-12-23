@@ -2478,7 +2478,7 @@ players = [
         "number": '31',
         "position": 'RB',
         "exp": 4,
-        "status": 'PS'
+        "status": 'Released'
       }
     ]
   },
@@ -4078,7 +4078,7 @@ players = [
         "number": '53',
         "position": 'LB',
         "exp": 0,
-        "status": 'Active',
+        "status": 'IR',
         "games": 11,
         "tackles": 66,
         "solo_tackles": 27,
@@ -4513,7 +4513,7 @@ players = [
     ]
   },
   {
-    "name": 'Roberet Beal Jr.',
+    "name": 'Robert Beal Jr.',
     "college": 'Georgia',
     "photo": 'https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/4259558.png&w=350&h=254',
     "season_stats_attributes": [
@@ -4785,6 +4785,20 @@ players = [
         "position": 'G',
         "exp": 1,
         "status": 'Released'
+      }
+    ]
+  },
+  {
+    "name": 'Jay Tufele',
+    "college": 'USC',
+    "photo": 'https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/4259647.png&w=350&h=254',
+    "season_stats_attributes": [
+      {
+        "year": 2026,
+        "number": '66',
+        "position": 'DT',
+        "exp": 6,
+        "status": 'PS'
       }
     ]
   },
@@ -5851,7 +5865,7 @@ players = [
         "number": '90',
         "position": 'DT',
         "exp": 10,
-        "status": 'Active',
+        "status": 'IR',
         "games": 14,
         "tackles": 48,
         "solo_tackles": 18,
@@ -6312,6 +6326,20 @@ players = [
     ]
   },
   {
+    "name": 'Zion Logue',
+    "college": 'Georgia',
+    "photo": 'https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/4427826.png&w=350&h=254',
+    "season_stats_attributes": [
+      {
+        "year": 2026,
+        "number": '96',
+        "position": 'DT',
+        "exp": 1,
+        "status": 'Active'
+      }
+    ]
+  },
+  {
     "name": 'Al-Quadin Muhammad',
     "college": 'Miami',
     "photo": 'https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/3051942.png&w=350&h=254',
@@ -6500,6 +6528,20 @@ players = [
         "tackles_loss": 5,
         "pass_def": 3,
         "fumble_rec": 1
+      }
+    ]
+  },
+  {
+    "name": 'C.J. Ravenell',
+    "college": 'Missouri Western',
+    "photo": 'https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/4700676.png&w=350&h=254',
+    "season_stats_attributes": [
+      {
+        "year": 2026,
+        "number": '99',
+        "position": 'DE',
+        "exp": 2,
+        "status": 'Active'
       }
     ]
   }
