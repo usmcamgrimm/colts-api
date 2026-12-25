@@ -6155,7 +6155,7 @@ players = [
         "number": '94',
         "position": 'DT',
         "exp": 8,
-        "status": 'Active',
+        "status": 'Waived',
         "games": 11,
         "tackles": 19,
         "solo_tackles": 8,
