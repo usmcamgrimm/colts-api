@@ -1,4 +1,6 @@
 class Rack::Attack
+  Rack::Attack.cache.store = ActiveSupport::Cache::MemoryStore.new
+
   throttle("requests/ip", limit: 60, period: 1.minute) do |req|
     req.ip
   end
