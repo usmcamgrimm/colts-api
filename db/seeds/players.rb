@@ -3943,7 +3943,7 @@ players = [
         "number": '51',
         "position": 'LB',
         "exp": 7,
-        "status": 'IR',
+        "status": 'Active',
         "games": 8,
         "tackles": 65,
         "solo_tackles": 33,
