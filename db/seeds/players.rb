@@ -409,7 +409,7 @@ players = [
         "number": '4',
         "position": 'QB',
         "exp": 4,
-        "status": 'PS'
+        "status": 'Active'
       }
     ]
   },
@@ -893,7 +893,7 @@ players = [
         "number": '9',
         "position": 'WR',
         "exp": 6,
-        "status": 'PS',
+        "status": 'Active',
         "games": 4,
         "rec": 2,
         "rec_targets": 6,
@@ -1991,7 +1991,7 @@ players = [
     "season_stats_attributes": [
       {
         "year": 2026,
-        "number": '26',
+        "number": '29',
         "position": 'CB',
         "exp": 5,
         "status": 'Active',
@@ -2257,30 +2257,16 @@ players = [
     "season_stats_attributes": [
       {
         "year": 2026,
-        "number": '29',
+        "number": '33',
         "position": 'CB',
         "exp": 0,
-        "status": 'Active',
+        "status": 'PS',
         "games": 6,
         "tackles": 9,
         "solo_tackles": 4,
         "assist": 5,
         "pass_def": 2,
         "fumble_rec": 1
-      }
-    ]
-  },
-  {
-    "name": 'Darren Hall',
-    "college": 'San Diego State',
-    "photo": 'https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/4261606.png&w=350&h=254',
-    "season_stats_attributes": [
-      {
-        "year": 2023,
-        "number": '30',
-        "position": 'CB',
-        "exp": 3,
-        "status": 'PS'
       }
     ]
   },
@@ -2778,7 +2764,7 @@ players = [
         "number": '35',
         "position": 'CB',
         "exp": 1,
-        "status": 'PS',
+        "status": 'Active',
         "games": 6,
         "tackles": 5,
         "solo_tackles": 3,
@@ -3525,7 +3511,7 @@ players = [
         "number": '45',
         "position": 'TE',
         "exp": 0,
-        "status": 'PS'
+        "status": 'Waived'
       }
     ]
   },
@@ -4977,10 +4963,10 @@ players = [
     "season_stats_attributes": [
       {
         "year": 2026,
-        "number": '69',
+        "number": '73',
         "position": 'T',
         "exp": 4,
-        "status": 'PS'
+        "status": 'Active'
       }
     ]
   },
