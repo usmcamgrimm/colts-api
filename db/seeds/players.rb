@@ -4446,6 +4446,20 @@ players = [
     ]
   },
   {
+    "name": 'Jimmy Ciarlo',
+    "college": 'Army',
+    "photo": 'https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/4689804.png&w=350&h=254',
+    "season_stats_attributes": [
+      {
+        "year": 2026,
+        "number": '59',
+        "position": 'LB',
+        "exp": 2,
+        "status": 'PS'
+      }
+    ]
+  },
+  {
     "name": 'Tanor Bortolini',
     "college": 'Wisconsin',
     "photo": 'https://a.espncdn.com/combiner/i?img=/i/headshots/nfl/players/full/4430957.png&w=350&h=254',
@@ -5108,7 +5122,7 @@ players = [
         "number": '73',
         "position": 'DE',
         "exp": 6,
-        "status": 'PS',
+        "status": 'Released',
         "games": 1,
         "tackles": 2,
         "solo_tackles": 1,
